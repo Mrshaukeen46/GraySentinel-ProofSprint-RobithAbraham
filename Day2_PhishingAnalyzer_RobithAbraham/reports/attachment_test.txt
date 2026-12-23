@@ -1,0 +1,8 @@
+
+========== ATTACHMENT ANALYSIS ==========
+Filename: test.txt
+Size: 11 bytes
+SHA256: a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e
+
+
+Total attachments: 1

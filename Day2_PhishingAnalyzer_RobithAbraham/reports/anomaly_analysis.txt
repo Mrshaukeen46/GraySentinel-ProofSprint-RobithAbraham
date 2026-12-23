@@ -1,0 +1,18 @@
+
+========== AUTHENTICATION ANALYSIS ==========
+SPF: temperror
+DKIM: none
+DMARC: temperror
+
+========== ANOMALY DETECTION ==========
+[!] From/Return-Path domain mismatch (+15)
+[!] Suspicious TLD: blog1seguimentmydomaine2bra[.]me (+15)
+[!] Urgency keywords: expirando hoje (+20)
+[!] Possible brand/display-name impersonation: bradesco (+15)
+[!] SPF temporary error (+5)
+[!] DKIM signature not present (+10)
+[!] DMARC temporary error (+5)
+
+========== RISK ASSESSMENT ==========
+Risk Score : 85/100
+Risk Level : CRITICAL
