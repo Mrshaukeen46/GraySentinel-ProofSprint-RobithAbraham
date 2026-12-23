@@ -1,0 +1,21 @@
+From: tester@example.com
+To: analyst@example.com
+Subject: Attachment functionality test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2951857124678966719=="
+
+--===============2951857124678966719==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Harmless local testing email.
+
+--===============2951857124678966719==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="test.txt"
+MIME-Version: 1.0
+
+SGVsbG8gV29ybGQ=
+
+--===============2951857124678966719==--
